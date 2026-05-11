@@ -1,7 +1,13 @@
-import '../models/user.dart';
 import '../models/user_role.dart';
 
-User currentUser = User(
-  name: "Олена",
-  role: UserRole.psychologist,
-);
+class CurrentUser {
+  final String uid;
+  final UserRole role;
+
+  CurrentUser({
+    required this.uid,
+    required this.role,
+  });
+}
+
+CurrentUser? currentUser;

@@ -1,9 +1,15 @@
 class Child {
+  final String? id;
   final String name;
-  final int age;
+  final String? surname;
+  final String? parentPhone;
+  final String? notes;
 
   Child({
+    this.id,
     required this.name,
-    required this.age,
+    this.surname,
+    this.parentPhone,
+    this.notes,
   });
 }
